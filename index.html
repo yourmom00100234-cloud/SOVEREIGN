@@ -4,9 +4,9 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>SOVEREIGN — 소버린 공식 아카이브</title>
-  <link rel="preconnect" href="[https://fonts.googleapis.com](https://fonts.googleapis.com)" />
-  <link rel="preconnect" href="[https://fonts.gstatic.com](https://fonts.gstatic.com)" crossorigin />
-  <link href="[https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Noto+Sans+KR:wght@300;400;500;700&display=swap](https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Noto+Sans+KR:wght@300;400;500;700&display=swap)" rel="stylesheet" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Noto+Sans+KR:wght@300;400;500;700&display=swap" rel="stylesheet" />
   <style>
     :root {
       --charcoal: #1C1C1E;
@@ -42,7 +42,6 @@
       font-family: 'Cormorant Garamond', Georgia, serif;
     }
 
-    /* Header */
     header {
       position: sticky;
       top: 0;
@@ -102,7 +101,6 @@
       white-space: nowrap;
     }
 
-    /* Hero */
     .hero {
       background-color: var(--charcoal);
       color: var(--ink-light);
@@ -125,8 +123,8 @@
     }
 
     .hero-mark {
-      width: 64px;
-      height: 64px;
+      width: 72px;
+      height: 72px;
       margin: 0 auto 20px;
       display: block;
     }
@@ -182,7 +180,6 @@
       border: 1px solid rgba(245, 242, 235, 0.35);
     }
 
-    /* Collection Section */
     .collection-section {
       max-width: 1120px;
       margin: 0 auto;
@@ -238,15 +235,29 @@
       position: relative;
       aspect-ratio: 4 / 5;
       background-color: #EFECE4;
-      overflow: hidden;
       border-bottom: 1px solid var(--cream-border);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+      text-align: center;
+      color: var(--ink-muted);
     }
 
-    .media-frame img {
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-      display: block;
+    .media-frame-code {
+      font-size: 0.72rem;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      margin-bottom: 8px;
+      color: var(--ink-dark);
+      opacity: 0.7;
+    }
+
+    .media-frame-label {
+      font-size: 0.92rem;
+      font-weight: 500;
+      color: var(--ink-dark);
     }
 
     .card-body {
@@ -321,7 +332,6 @@
       background-color: var(--charcoal-soft);
     }
 
-    /* Footer */
     footer {
       background-color: var(--charcoal);
       color: var(--ink-light-muted);
@@ -347,18 +357,23 @@
   <header>
     <div class="nav-inner">
       <a href="#top" class="brand-link">
-        <svg width="20" height="20" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3.5" aria-hidden="true">
-          <rect x="24" y="10" width="16" height="10" />
-          <path d="M40 20L24 44" />
-          <path d="M22 24H14V34H26" />
-          <path d="M42 30H50V40H38" />
-          <path d="M24 44L32 54L40 44" />
+        <svg width="22" height="22" viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="5.5" stroke-linecap="square" stroke-linejoin="miter" aria-hidden="true">
+          <!-- 상단 사각형 -->
+          <path d="M36 16H68V42H48L56 56" />
+          <!-- 좌측 S 형태 -->
+          <path d="M36 28C22 28 18 36 18 44C18 52 24 56 34 56H62" />
+          <!-- 중앙 V 형태 -->
+          <path d="M38 66L50 90L66 22H74" />
+          <!-- 우측 하단 커브 -->
+          <path d="M68 44C78 44 82 50 82 60V72C82 78 77 82 70 82H62" />
+          <!-- 좌측 하단 커브 -->
+          <path d="M18 64V72C18 78 23 82 30 82H42" />
         </svg>
         <span>SOVEREIGN</span>
       </a>
       <div class="nav-actions">
         <a href="#collection" class="nav-text-link">컬렉션</a>
-        <a id="header-shop-link" href="[https://marpple.shop/kr/sovereign_____muSpvH](https://marpple.shop/kr/sovereign_____muSpvH)" target="_blank" rel="noopener noreferrer" class="nav-shop-btn">마플샵 →</a>
+        <a id="header-shop-link" href="https://marpple.shop/kr/sovereign_____muSpvH" target="_blank" rel="noopener noreferrer" class="nav-shop-btn">마플샵 →</a>
       </div>
     </div>
   </header>
@@ -367,19 +382,19 @@
     <section class="hero">
       <div class="hero-inner">
         <p class="hero-eyebrow">QUIET LUXURY · ARCHIVE 01</p>
-        <svg class="hero-mark" viewBox="0 0 64 64" fill="none" stroke="#F5F2EB" stroke-width="3" aria-hidden="true">
-          <rect x="24" y="10" width="16" height="10" />
-          <path d="M40 20L24 44" />
-          <path d="M22 24H14V34H26" />
-          <path d="M42 30H50V40H38" />
-          <path d="M24 44L32 54L40 44" />
+        <svg class="hero-mark" viewBox="0 0 100 100" fill="none" stroke="#F5F2EB" stroke-width="4.5" stroke-linecap="square" stroke-linejoin="miter" aria-hidden="true">
+          <path d="M36 16H68V42H48L56 56" />
+          <path d="M36 28C22 28 18 36 18 44C18 52 24 56 34 56H62" />
+          <path d="M38 66L50 90L66 22H74" />
+          <path d="M68 44C78 44 82 50 82 60V72C82 78 77 82 70 82H62" />
+          <path d="M18 64V72C18 78 23 82 30 82H42" />
         </svg>
         <h1 class="hero-title serif">SOVEREIGN</h1>
         <p class="hero-subtitle">소버린 공식 아카이브</p>
         <p class="hero-desc">불필요한 장식을 덜어낸 절제된 비율과 미니멀 모노그램. 소버린의 첫 번째 컬렉션 3종을 지금 만나보세요.</p>
         <div class="hero-cta-group">
           <a href="#collection" class="btn-light">컬렉션 보기</a>
-          <a id="hero-shop-link" href="[https://marpple.shop/kr/sovereign_____muSpvH](https://marpple.shop/kr/sovereign_____muSpvH)" target="_blank" rel="noopener noreferrer" class="btn-outline-light">마플샵 바로가기 ↗</a>
+          <a id="hero-shop-link" href="https://marpple.shop/kr/sovereign_____muSpvH" target="_blank" rel="noopener noreferrer" class="btn-outline-light">마플샵 바로가기 ↗</a>
         </div>
       </div>
     </section>
@@ -388,7 +403,7 @@
       <div class="section-header">
         <p class="section-eyebrow">ARCHIVE 01 · LINEUP</p>
         <h2 class="section-title serif">COLLECTION</h2>
-        <p class="section-desc">각 상품의 보기 탭을 눌러 컷 구성을 확인한 뒤 마플샵에서 바로 주문할 수 있습니다.</p>
+        <p class="section-desc">각 상품의 보기 탭을 눌러 구성을 확인한 뒤 마플샵에서 바로 주문할 수 있습니다.</p>
       </div>
 
       <div id="product-grid" class="product-grid"></div>
@@ -402,24 +417,18 @@
 
   <script>
     const SOVEREIGN_CONFIG = {
-      shopUrl: "[https://marpple.shop/kr/sovereign_____muSpvH](https://marpple.shop/kr/sovereign_____muSpvH)",
+      shopUrl: "https://marpple.shop/kr/sovereign_____muSpvH",
       products: [
         {
           id: "cap",
           name: "소버린 볼캡",
           spec: "블랙 캡 · 모노그램 프론트",
           price: "₩ 87,900",
-          url: "[https://marpple.shop/kr/sovereign_____muSpvH](https://marpple.shop/kr/sovereign_____muSpvH)",
+          url: "https://marpple.shop/kr/sovereign_____muSpvH",
           defaultView: 0,
           views: [
-            {
-              label: "컷 1",
-              imageUrl: "[https://common.image.cf.marpple.co/files/u_6600308/2026/12/original/728b1bb0a51f566a6382666150efc10e1507d9591.png?q=92&w=1040&f=jpeg&bg=f6f6f6](https://common.image.cf.marpple.co/files/u_6600308/2026/12/original/728b1bb0a51f566a6382666150efc10e1507d9591.png?q=92&w=1040&f=jpeg&bg=f6f6f6)"
-            },
-            {
-              label: "컷 2",
-              imageUrl: "[https://common.image.cf.marpple.co/files/u_6600308/2026/12/original/5638d6597c224fcda0693327e4379fbe9ab95e581.png?q=92&w=1040&f=jpeg&bg=f6f6f6](https://common.image.cf.marpple.co/files/u_6600308/2026/12/original/5638d6597c224fcda0693327e4379fbe9ab95e581.png?q=92&w=1040&f=jpeg&bg=f6f6f6)"
-            }
+            { code: "VIEW 01", label: "정면 뷰" },
+            { code: "VIEW 02", label: "디테일 뷰" }
           ]
         },
         {
@@ -427,21 +436,12 @@
           name: "소버린 맨투맨",
           spec: "크루넥 · 미니멀 프론트 & 백 로고",
           price: "₩ 110,500",
-          url: "[https://marpple.shop/kr/sovereign_____muSpvH](https://marpple.shop/kr/sovereign_____muSpvH)",
+          url: "https://marpple.shop/kr/sovereign_____muSpvH",
           defaultView: 0,
           views: [
-            {
-              label: "컷 1",
-              imageUrl: "[https://common.image.cf.marpple.co/files/u_6600308/2026/12/original/f3d899d36111f7587c8ebfe49ebc4aaf5eb612681.png?q=92&w=530&f=jpeg&bg=f6f6f6](https://common.image.cf.marpple.co/files/u_6600308/2026/12/original/f3d899d36111f7587c8ebfe49ebc4aaf5eb612681.png?q=92&w=530&f=jpeg&bg=f6f6f6)"
-            },
-            {
-              label: "컷 2",
-              imageUrl: "[https://common.image.cf.marpple.co/files/u_6600308/2026/12/original/c2b58acfb771b64e96decf47e287052c99bd95a71.png?q=92&w=1040&f=jpeg&bg=f6f6f6](https://common.image.cf.marpple.co/files/u_6600308/2026/12/original/c2b58acfb771b64e96decf47e287052c99bd95a71.png?q=92&w=1040&f=jpeg&bg=f6f6f6)"
-            },
-            {
-              label: "컷 3",
-              imageUrl: "[https://common.image.cf.marpple.co/files/u_6600308/2026/12/original/69d2cbd8c24d831bb33152fdfc7f84b2e1163f5d1.png?q=92&w=1040&f=jpeg&bg=f6f6f6](https://common.image.cf.marpple.co/files/u_6600308/2026/12/original/69d2cbd8c24d831bb33152fdfc7f84b2e1163f5d1.png?q=92&w=1040&f=jpeg&bg=f6f6f6)"
-            }
+            { code: "VIEW 01", label: "앞면 구성" },
+            { code: "VIEW 02", label: "뒷면 로고" },
+            { code: "VIEW 03", label: "전체 컷" }
           ]
         },
         {
@@ -449,21 +449,12 @@
           name: "소버린 오버핏 티",
           spec: "오버핏 반팔 · 미니멀 프론트 & 백 로고",
           price: "₩ 75,600",
-          url: "[https://marpple.shop/kr/sovereign_____muSpvH](https://marpple.shop/kr/sovereign_____muSpvH)",
+          url: "https://marpple.shop/kr/sovereign_____muSpvH",
           defaultView: 0,
           views: [
-            {
-              label: "컷 1",
-              imageUrl: "[https://common.image.cf.marpple.co/files/u_6600308/2026/12/original/60bbd8996b26c3b7069c22e1983c8becec798d521.png?q=92&w=1040&f=jpeg&bg=f6f6f6](https://common.image.cf.marpple.co/files/u_6600308/2026/12/original/60bbd8996b26c3b7069c22e1983c8becec798d521.png?q=92&w=1040&f=jpeg&bg=f6f6f6)"
-            },
-            {
-              label: "컷 2",
-              imageUrl: "[https://common.image.cf.marpple.co/files/u_6600308/2026/12/original/d82db2bea613bef4820eecffc421311e3ed056cb1.png?q=92&w=1040&f=jpeg&bg=f6f6f6](https://common.image.cf.marpple.co/files/u_6600308/2026/12/original/d82db2bea613bef4820eecffc421311e3ed056cb1.png?q=92&w=1040&f=jpeg&bg=f6f6f6)"
-            },
-            {
-              label: "컷 3",
-              imageUrl: "[https://common.image.cf.marpple.co/files/u_6600308/2026/12/original/3f81c0583acbbf35e8afa1e10b88677d16abc5bf1.png?q=92&w=1040&f=jpeg&bg=f6f6f6](https://common.image.cf.marpple.co/files/u_6600308/2026/12/original/3f81c0583acbbf35e8afa1e10b88677d16abc5bf1.png?q=92&w=1040&f=jpeg&bg=f6f6f6)"
-            }
+            { code: "VIEW 01", label: "앞면 구성" },
+            { code: "VIEW 02", label: "뒷면 로고" },
+            { code: "VIEW 03", label: "전체 컷" }
           ]
         }
       ]
@@ -497,7 +488,8 @@
           return `
             <article class="product-card">
               <div class="media-frame">
-                <img src="${currentView.imageUrl}" alt="${product.name} ${currentView.label}" loading="lazy" />
+                <span class="media-frame-code">${currentView.code}</span>
+                <span class="media-frame-label">${product.name} · ${currentView.label}</span>
               </div>
               <div class="card-body">
                 <div class="view-tabs">${tabsHtml}</div>
