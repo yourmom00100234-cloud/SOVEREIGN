@@ -1,0 +1,516 @@
+```html
+<!DOCTYPE html>
+<html lang="ko" class="scroll-smooth">
+<head>
+  <!-- Viewport configuration for responsive mobile-first layout -->
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SOVEREIGN 소버린 — Archive 01</title>
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Serif display & clean Korean/Latin sans-serif typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Inter:wght@300;400;500&family=Noto+Sans+KR:wght@300;400;500;600&display=swap"
+    rel="stylesheet"
+  />
+
+  <script>
+    // Configure SOVEREIGN brand palette (#1C1C1E Charcoal & #F5F2EB Cream) and typography
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            serif: ['"Cinzel"', '"Cormorant Garamond"', 'Georgia', 'serif'],
+            editorial: ['"Cormorant Garamond"', 'Georgia', 'serif'],
+            sans: ['"Noto Sans KR"', '"Inter"', '-apple-system', 'BlinkMacSystemFont', 'sans-serif'],
+          },
+          colors: {
+            charcoal: {
+              DEFAULT: '#1C1C1E',
+              deep: '#131315',
+              soft: '#27272A',
+              muted: '#9E9A92',
+            },
+            cream: {
+              DEFAULT: '#F5F2EB',
+              soft: '#ECE7DC',
+              border: '#DDD7CA',
+              ink: '#57534E',
+            },
+          },
+          letterSpacing: {
+            monument: '0.26em',
+            wide2: '0.16em',
+          },
+        },
+      },
+    };
+  </script>
+
+  <style>
+    /* Base page surface and selection styling */
+    body {
+      background-color: #F5F2EB;
+      color: #1C1C1E;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    }
+
+    ::selection {
+      background-color: #1C1C1E;
+      color: #F5F2EB;
+    }
+
+    /* Subtle editorial studio texture for placeholder visual frames */
+    .editorial-grid-bg {
+      background-image:
+        linear-gradient(to right, rgba(28, 28, 30, 0.04) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(28, 28, 30, 0.04) 1px, transparent 1px);
+      background-size: 28px 28px;
+    }
+  </style>
+</head>
+<body class="bg-cream text-charcoal font-sans antialiased overflow-x-hidden">
+
+  <!-- =====================================================================
+       1. TOP NAVIGATION BAR (CHARCOAL #1C1C1E)
+       ===================================================================== -->
+  <header class="sticky top-0 z-40 bg-charcoal text-cream border-b border-cream/10">
+    <div class="max-w-6xl mx-auto px-4 sm:px-8 h-16 flex items-center justify-between gap-4">
+      <!-- Brand Monogram + Wordmark -->
+      <a href="#top" class="flex items-center gap-2.5 group shrink-0">
+        <svg viewBox="0 0 160 180" fill="none" xmlns="http://www.w3.org/2000/svg" class="w-5 h-6 text-cream group-hover:opacity-75 transition-opacity" aria-hidden="true">
+          <path d="M52 24H108V54H68L82 82H106L80 144L54 82H42C34 82 28 76 28 68V52C28 40 38 32 52 32" stroke="currentColor" stroke-width="5.5" stroke-linecap="square" />
+          <path d="M114 44H128L94 128H116C126 128 134 120 134 110V94C134 84 126 76 116 76H62C52 76 44 68 44 58V48" stroke="currentColor" stroke-width="5.5" stroke-linecap="square" />
+          <path d="M36 102V112C36 122 44 130 54 130H68" stroke="currentColor" stroke-width="5.5" stroke-linecap="square" />
+        </svg>
+        <span class="font-serif text-sm sm:text-base tracking-monument font-medium text-cream">
+          SOVEREIGN
+        </span>
+      </a>
+
+      <!-- Navigation Links + MarppleShop Link -->
+      <nav class="flex items-center gap-4 sm:gap-7 text-xs text-cream/80">
+        <a href="#collection" class="hover:text-cream transition-colors py-2">
+          컬렉션
+        </a>
+        <a href="#about" class="hidden sm:inline-block hover:text-cream transition-colors py-2">
+          브랜드 소개
+        </a>
+        <a
+          id="header-shop-link"
+          href="https://marpple.shop/kr/sovereign_____muSpvH"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="px-3.5 py-2 border border-cream/30 hover:bg-cream hover:text-charcoal text-cream text-[11px] font-medium tracking-wider rounded-sm transition-colors"
+        >
+          마플샵 &rarr;
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- =====================================================================
+       2. HERO SECTION (CHARCOAL #1C1C1E)
+       ===================================================================== -->
+  <main id="top">
+    <section class="bg-charcoal text-cream border-b border-cream/10">
+      <div class="max-w-5xl mx-auto px-5 sm:px-8 py-16 sm:py-24 flex flex-col items-center text-center">
+        <p class="text-[11px] tracking-monument uppercase text-charcoal-muted mb-6">
+          QUIET LUXURY · ARCHIVE 01
+        </p>
+
+        <!-- Minimal SOVEREIGN Crest Mark -->
+        <div class="w-16 h-20 sm:w-20 sm:h-24 mb-6 text-cream">
+          <svg viewBox="0 0 160 180" fill="none" xmlns="http://www.w3.org/2000/svg" class="w-full h-full" aria-hidden="true">
+            <path d="M52 24H108V54H68L82 82H106L80 144L54 82H42C34 82 28 76 28 68V52C28 40 38 32 52 32" stroke="currentColor" stroke-width="3.6" stroke-linecap="square" />
+            <path d="M114 44H128L94 128H116C126 128 134 120 134 110V94C134 84 126 76 116 76H62C52 76 44 68 44 58V48" stroke="currentColor" stroke-width="3.6" stroke-linecap="square" />
+            <path d="M36 102V112C36 122 44 130 54 130H68" stroke="currentColor" stroke-width="3.6" stroke-linecap="square" />
+          </svg>
+        </div>
+
+        <h1 class="font-serif text-3xl sm:text-5xl md:text-6xl tracking-[0.26em] font-normal text-cream pl-[0.26em]">
+          SOVEREIGN
+        </h1>
+        <p class="mt-2 font-editorial italic text-lg sm:text-xl text-cream/85">
+          소버린 공식 아카이브
+        </p>
+
+        <p class="mt-5 text-xs sm:text-sm text-cream/75 font-light leading-relaxed max-w-md">
+          불필요한 장식을 덜어낸 절제된 비율과 미니멀 모노그램.
+          소버린의 첫 번째 컬렉션 3종을 지금 만나보세요.
+        </p>
+
+        <div class="mt-8 flex flex-wrap items-center justify-center gap-3 sm:gap-4">
+          <a
+            href="#collection"
+            class="px-7 py-3.5 bg-cream hover:bg-cream-soft text-charcoal text-xs font-medium tracking-wide2 uppercase rounded-sm transition-colors"
+          >
+            컬렉션 보기
+          </a>
+          <a
+            id="hero-shop-link"
+            href="https://marpple.shop/kr/sovereign_____muSpvH"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="px-7 py-3.5 border border-cream/35 hover:border-cream text-cream text-xs font-medium tracking-wide2 rounded-sm transition-colors"
+          >
+            마플샵 바로가기 &nearr;
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         3. COLLECTION SECTION — 3 PRODUCTS ON CREAM (#F5F2EB)
+         =================================================================== -->
+    <section id="collection" class="bg-cream text-charcoal py-16 sm:py-24 px-4 sm:px-8">
+      <div class="max-w-6xl mx-auto">
+        <!-- Section Heading -->
+        <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 pb-8 mb-10 border-b border-cream-border">
+          <div>
+            <p class="text-[11px] tracking-monument uppercase text-cream-ink mb-2">
+              ARCHIVE 01 · LINEUP
+            </p>
+            <h2 class="font-serif text-2xl sm:text-4xl tracking-wide2 text-charcoal">
+              COLLECTION
+            </h2>
+          </div>
+          <p class="text-xs sm:text-sm text-cream-ink font-light leading-relaxed max-w-sm">
+            각 상품의 보기 탭을 눌러 앞면·뒷면·디테일 구성을 확인한 뒤 마플샵에서 바로 주문할 수 있습니다.
+          </p>
+        </div>
+
+        <!-- 3-Product Responsive Grid -->
+        <div id="product-grid" class="grid grid-cols-1 md:grid-cols-3 gap-6 sm:gap-8">
+          <!-- Rendered by renderCollection() -->
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =====================================================================
+       4. BRAND NOTE & FOOTER (CHARCOAL #1C1C1E)
+       ===================================================================== -->
+  <footer id="about" class="bg-charcoal text-cream border-t border-cream/10">
+    <div class="max-w-6xl mx-auto px-5 sm:px-8 py-14 sm:py-16">
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-8 pb-10 border-b border-cream/10 text-xs sm:text-sm font-light leading-relaxed">
+        <div class="space-y-2">
+          <p class="font-serif text-xs tracking-monument uppercase text-charcoal-muted">
+            SOVEREIGN · 소버린
+          </p>
+          <p class="text-cream/85">
+            정제된 실루엣과 선명한 모노그램을 중심으로 일상에 오래 남는 에센셜 아이템을 선보입니다.
+          </p>
+        </div>
+        <div class="space-y-2">
+          <p class="font-serif text-xs tracking-monument uppercase text-charcoal-muted">
+            ORDER &amp; FULFILLMENT
+          </p>
+          <p class="text-cream/80">
+            모든 주문과 결제, 제작 및 배송은 공식 연결된 마플샵(MarppleShop) 스토어를 통해 안전하게 진행됩니다.
+          </p>
+        </div>
+      </div>
+
+      <div class="pt-8 flex flex-col sm:flex-row items-center justify-between gap-3 text-[11px] tracking-wider text-charcoal-muted">
+        <span class="font-serif text-sm tracking-monument text-cream">SOVEREIGN</span>
+        <span>&copy; 2026 SOVEREIGN. ALL RIGHTS RESERVED.</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- =====================================================================
+       5. CONFIGURATION & RENDER LOGIC (EDIT LINKS, PRICES, OR IMAGES HERE)
+       ===================================================================== -->
+  <script>
+    /**
+     * [SOVEREIGN_CONFIG]
+     * - defaultShopUrl: 모든 BUY NOW 버튼과 상단 마플샵 링크가 기본적으로 연결되는 주소입니다.
+     * - 각 상품의 shopUrl을 비워두거나("") defaultShopUrl과 같게 두면 위 기본 마플샵 주소로 이동합니다.
+     * - imageUrl: 나중에 외부 이미지 링크("https://...")를 넣으면 해당 프레임에 사진이 표시되고,
+     *             비워두면("") 깨진 이미지 아이콘 없이 깔끔한 에디토리얼 프레임이 표시됩니다.
+     */
+    const SOVEREIGN_CONFIG = {
+      defaultShopUrl: "https://marpple.shop/kr/sovereign_____muSpvH",
+      products: [
+        {
+          id: "cap",
+          code: "01",
+          koTitle: "소버린 볼캡",
+          enTitle: "SOVEREIGN BALL CAP",
+          price: "₩34,000",
+          summary: "전면 중앙 SOVEREIGN 크레스트 포인트 · 데일리 코튼 트윌 핏",
+          shopUrl: "",
+          defaultView: "front",
+          views: [
+            {
+              key: "front",
+              label: "앞면",
+              badge: "FRONT VIEW",
+              headline: "FRONT CREST",
+              detail: "정면 패널 중앙 SOVEREIGN 모노그램 & 레터링 배치",
+              imageUrl: "",
+            },
+            {
+              key: "detail",
+              label: "디테일",
+              badge: "PANEL DETAIL",
+              headline: "CROWN & BRIM",
+              detail: "곡선 챙 라인과 안정적인 크라운 쉐입 디테일",
+              imageUrl: "",
+            },
+          ],
+        },
+        {
+          id: "sweatshirt",
+          code: "02",
+          koTitle: "소버린 맨투맨",
+          enTitle: "SOVEREIGN SWEATSHIRT",
+          price: "₩49,000",
+          summary: "앞면 좌측 미니 로고 & 뒷면 대형 SOVEREIGN 마크 · 남녀공용 핏",
+          shopUrl: "",
+          defaultView: "back",
+          views: [
+            {
+              key: "front",
+              label: "앞면",
+              badge: "FRONT VIEW",
+              headline: "LEFT CHEST MARK",
+              detail: "좌측 가슴 포인트 SOVEREIGN 미니 모노그램",
+              imageUrl: "",
+            },
+            {
+              key: "back",
+              label: "뒷면",
+              badge: "BACK VIEW",
+              headline: "BACK STATEMENT",
+              detail: "등판 중앙 대형 SOVEREIGN 모노그램 & 타이포그래피",
+              imageUrl: "",
+            },
+            {
+              key: "detail",
+              label: "디테일",
+              badge: "RIB & SILHOUETTE",
+              headline: "CREWNECK & RIB",
+              detail: "넥라인·소매·밑단 시보리 마감 및 여유 있는 루즈 핏",
+              imageUrl: "",
+            },
+          ],
+        },
+        {
+          id: "tee",
+          code: "03",
+          koTitle: "소버린 오버핏 티",
+          enTitle: "SOVEREIGN OVERFIT T-SHIRT",
+          price: "₩29,000",
+          summary: "앞면 포인트 & 뒷면 대형 마크 · 여유로운 오버핏 실루엣",
+          shopUrl: "",
+          defaultView: "back",
+          views: [
+            {
+              key: "front",
+              label: "앞면",
+              badge: "FRONT VIEW",
+              headline: "CHEST EMBLEM",
+              detail: "전면 미니멀 크레스트 포인트 구성",
+              imageUrl: "",
+            },
+            {
+              key: "back",
+              label: "뒷면",
+              badge: "BACK VIEW",
+              headline: "LARGE BACK GRAPHIC",
+              detail: "뒷면 중앙 SOVEREIGN 시그니처 대형 마크",
+              imageUrl: "",
+            },
+            {
+              key: "detail",
+              label: "디테일",
+              badge: "OVERFIT CUT",
+              headline: "DROP SHOULDER",
+              detail: "드롭 숄더와 넉넉한 기장감의 오버핏 컷",
+              imageUrl: "",
+            },
+          ],
+        },
+      ],
+    };
+
+    // Track active view per product card
+    const selectedViews = {};
+    SOVEREIGN_CONFIG.products.forEach((item) => {
+      selectedViews[item.id] = item.defaultView;
+    });
+
+    // Resolve destination URL for header links and product BUY NOW buttons
+    function getShopUrl(customUrl) {
+      if (typeof customUrl === "string" && customUrl.trim().length > 0) {
+        return customUrl.trim();
+      }
+      return SOVEREIGN_CONFIG.defaultShopUrl;
+    }
+
+    // Sync top navigation and hero shop links with defaultShopUrl
+    function syncHeaderShopLinks() {
+      const targetUrl = getShopUrl("");
+      const headerLink = document.getElementById("header-shop-link");
+      const heroLink = document.getElementById("hero-shop-link");
+      if (headerLink) headerLink.href = targetUrl;
+      if (heroLink) heroLink.href = targetUrl;
+    }
+
+    // Build visual frame: renders external image if imageUrl is set, otherwise clean studio frame
+    function buildVisualFrame(product, view) {
+      const hasImage = typeof view.imageUrl === "string" && view.imageUrl.trim().length > 0;
+
+      if (hasImage) {
+        return `
+          <div class="relative aspect-[4/5] w-full bg-cream-soft border border-cream-border rounded-sm overflow-hidden flex items-center justify-center">
+            <img
+              src="${view.imageUrl.trim()}"
+              alt="${product.koTitle} - ${view.label}"
+              class="w-full h-full object-cover"
+              onerror="this.style.display='none'; this.nextElementSibling.classList.remove('hidden');"
+            />
+            <div class="hidden flex-col items-center justify-center text-center p-6">
+              <span class="text-[10px] tracking-monument uppercase text-cream-ink mb-2">SOVEREIGN ARCHIVE</span>
+              <p class="font-serif text-base text-charcoal">${product.koTitle}</p>
+              <p class="text-xs text-cream-ink mt-1">${view.label} · 마플샵에서 확인하기</p>
+            </div>
+          </div>
+        `;
+      }
+
+      return `
+        <div class="relative aspect-[4/5] w-full bg-cream-soft editorial-grid-bg border border-cream-border rounded-sm p-6 flex flex-col justify-between">
+          <!-- Top Frame Metadata -->
+          <div class="flex items-center justify-between text-[10px] tracking-monument uppercase text-cream-ink">
+            <span>NO. ${product.code}</span>
+            <span>${view.badge}</span>
+          </div>
+
+          <!-- Center Minimalist Editorial Crest -->
+          <div class="my-auto flex flex-col items-center text-center px-2">
+            <div class="w-12 h-14 mb-4 text-charcoal">
+              <svg viewBox="0 0 160 180" fill="none" xmlns="http://www.w3.org/2000/svg" class="w-full h-full" aria-hidden="true">
+                <path d="M52 24H108V54H68L82 82H106L80 144L54 82H42C34 82 28 76 28 68V52C28 40 38 32 52 32" stroke="currentColor" stroke-width="4.5" stroke-linecap="square" />
+                <path d="M114 44H128L94 128H116C126 128 134 120 134 110V94C134 84 126 76 116 76H62C52 76 44 68 44 58V48" stroke="currentColor" stroke-width="4.5" stroke-linecap="square" />
+                <path d="M36 102V112C36 122 44 130 54 130H68" stroke="currentColor" stroke-width="4.5" stroke-linecap="square" />
+              </svg>
+            </div>
+            <p class="font-serif text-sm sm:text-base tracking-wide2 text-charcoal">
+              ${view.headline}
+            </p>
+            <p class="mt-2 text-xs text-cream-ink font-light leading-relaxed max-w-[220px]">
+              ${view.detail}
+            </p>
+          </div>
+
+          <!-- Bottom Frame Caption -->
+          <div class="pt-3 border-t border-cream-border flex items-center justify-between text-[11px] text-cream-ink">
+            <span>${product.koTitle}</span>
+            <span class="font-medium text-charcoal">${view.label}</span>
+          </div>
+        </div>
+      `;
+    }
+
+    // Render all three collection cards
+    function renderCollection() {
+      syncHeaderShopLinks();
+      const grid = document.getElementById("product-grid");
+      if (!grid) return;
+
+      grid.innerHTML = SOVEREIGN_CONFIG.products
+        .map((product) => {
+          const activeKey = selectedViews[product.id] || product.defaultView;
+          const activeView =
+            product.views.find((v) => v.key === activeKey) || product.views[0];
+          const checkoutUrl = getShopUrl(product.shopUrl);
+
+          const viewTabs = product.views
+            .map((v) => {
+              const isSelected = v.key === activeView.key;
+              return `
+                <button
+                  type="button"
+                  onclick="selectView('${product.id}', '${v.key}')"
+                  class="px-3 py-1.5 text-xs rounded-sm transition-colors cursor-pointer ${
+                    isSelected
+                      ? "bg-charcoal text-cream font-medium"
+                      : "text-cream-ink hover:text-charcoal"
+                  }"
+                >
+                  ${v.label}
+                </button>
+              `;
+            })
+            .join("");
+
+          return `
+            <article class="bg-cream border border-cream-border rounded-sm p-5 sm:p-6 flex flex-col justify-between gap-6">
+              <div class="space-y-4">
+                <!-- View Switcher Bar (앞면 / 뒷면 / 디테일) -->
+                <div class="flex items-center justify-between gap-2">
+                  <span class="text-[11px] tracking-monument uppercase text-cream-ink">
+                    ITEM ${product.code}
+                  </span>
+                  <div class="inline-flex items-center bg-cream-soft border border-cream-border p-0.5 rounded-sm">
+                    ${viewTabs}
+                  </div>
+                </div>
+
+                <!-- Minimalist Frame -->
+                ${buildVisualFrame(product, activeView)}
+
+                <!-- Product Title & Price -->
+                <div class="pt-1 space-y-1.5">
+                  <div class="flex items-baseline justify-between gap-3">
+                    <h3 class="text-lg font-medium text-charcoal">
+                      ${product.koTitle}
+                    </h3>
+                    <span class="text-base font-medium text-charcoal shrink-0">
+                      ${product.price}
+                    </span>
+                  </div>
+                  <p class="font-serif text-[11px] tracking-wider uppercase text-cream-ink">
+                    ${product.enTitle}
+                  </p>
+                  <p class="text-xs text-cream-ink font-light leading-relaxed pt-2 border-t border-cream-border">
+                    ${product.summary}
+                  </p>
+                </div>
+              </div>
+
+              <!-- Prominent BUY NOW Button -->
+              <a
+                href="${checkoutUrl}"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="w-full py-3.5 px-5 bg-charcoal hover:bg-charcoal-deep text-cream text-xs font-medium tracking-monument uppercase rounded-sm transition-colors flex items-center justify-center gap-2"
+              >
+                <span>BUY NOW</span>
+                <span aria-hidden="true">&rarr;</span>
+              </a>
+            </article>
+          `;
+        })
+        .join("");
+    }
+
+    // Switch active front/back/detail tab for a product
+    function selectView(productId, viewKey) {
+      selectedViews[productId] = viewKey;
+      renderCollection();
+    }
+
+    document.addEventListener("DOMContentLoaded", renderCollection);
+  </script>
+</body>
+</html>
+```
